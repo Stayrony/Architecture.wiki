@@ -1,0 +1,1 @@
+Describe server .NET Core architecture
