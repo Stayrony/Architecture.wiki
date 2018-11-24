@@ -1,0 +1,1 @@
+Describe Xamarin.Forms application architecture.
